@@ -1,0 +1,467 @@
+html,
+body,
+div {
+    margin: 0;
+    font-size: 18px;
+    font-family: 'Croissant One', cursive;
+    
+    /* Disable text selection */
+    -webkit-user-select: none; /* Safari */
+    -ms-user-select: none; /* IE 10 and IE 11 */
+    user-select: none; /* Standard syntax */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.head-container {
+    display: flex;
+    padding: 30px;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 3px solid #f1c992;
+}
+
+.center-head {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#logo-img {
+    width: 50%;
+}
+
+.language-selector {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 3%;
+    margin-top: 1%;
+}
+
+.language-selector a {
+    padding: 1%;
+}
+
+.language-selector a img {
+    width:50px;
+}
+
+body {
+     width: 100%;
+     margin: 0;
+     padding: 0;
+     font-family: open sans;
+     background: #f1ab4b;
+}
+
+/*Sezione ALLERGENI*/
+
+.sezione-allergeni {
+    margin: 2%;
+    margin-top: 30px;
+
+    border: 13px solid white;
+    border-style: double;
+    border-radius: 20px;
+}
+
+.show-modal {
+    font-weight: 600;
+    padding: 1.75rem 3.5rem;
+    margin: 0.5em 2.5em;
+    border: none;
+    color: #f1ab4b;
+    cursor: pointer;
+    background-color: #85341d;
+    border-radius: 40px;
+    margin-bottom: 5%;
+}
+
+.container-show-allergeni {
+    display: flex;
+    justify-content: center;
+}
+
+.close-modal {
+  margin-top: 5%;
+  display: flex;
+  width: 100%;
+  justify-content: flex-end;
+  font-size: 2.5rem;
+  color: #85341d;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.close-modal img{
+    width: 80px;
+    border: 3px solid lightgray;
+    box-shadow: 10px 5px lightgray;
+}
+
+.modal p {
+    font-size: 17px;
+    padding: 5px;
+}
+
+.hidden {
+  display: none;
+}
+
+.modal {
+  position: relative;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -25%);
+  width: 80%;
+
+  background-color: white;
+  padding: 6rem;
+  border-radius: 5px;
+  box-shadow: 0 3rem 5rem rgba(0, 0, 0, 0.3);
+  z-index: 10;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(3px);
+  z-index: 5;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    margin-top: 1%;
+    text-align: center;
+    color: #85341d;
+}
+
+
+h4 {
+    font-family: 'Playfair Display', serif;
+    padding-top: 3%;
+    text-align: center;
+    color: #85341d;
+}
+
+p {
+    text-align: center;
+    font-family: 'Playfair Display', serif; 
+}
+
+
+/* Section FOOTER */
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+
+    background-color: #ffffff61;
+    border-top: 10px solid #85341d;
+    margin-top: 2.5%;   
+}
+
+.footer-container ul {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    flex-wrap: wrap;
+}
+
+.first-container{
+    font-family: 'Playfair Display', serif;
+    color: black;
+    width: 45%;
+}
+
+.second-container{
+    color: black;
+    width: 45%;
+}
+
+.first-container li {
+    font-size: 1.5em;
+    line-height: 2.5;
+    font-family: 'Playfair Display', serif;
+}
+
+.second-container p {
+    font-size: 1.5em;
+    font-family: 'Playfair Display', serif;
+}
+
+#info-title {
+    font-size: 1.5em;
+    display: flex;
+    justify-content: center;
+    color: #85341d;
+    text-decoration: underline;
+}
+
+#social-title {
+    display: flex;
+    justify-content: center;
+    color: #85341d;
+    text-decoration: underline;
+}
+
+.facebook-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.instagram-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+a.bi.bi-facebook {
+    color: #85341d;
+}
+
+a.bi.bi-instagram {
+    color: #85341d;
+}
+
+.footer-separator {
+    margin-top: 5%;
+    border: 2px solid #f1c992;
+}
+
+.fixed-price-container {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.fixed-product-price {
+    width: 50%;
+    display: flex;
+    font-size: 1em;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.fixed-product-price p {
+    font-family: 'Croissant One', cursive;
+}
+
+.show-allergeni-back {
+    display: flex;
+    font-weight: 600;
+    margin: 0.5em 2.5em;
+    font-size: 1em;
+    border: none;
+    color: #f1ab4b;
+    cursor: pointer;
+    background-color: #85341d;
+    border-radius: 40px;
+    margin-bottom: 5%;
+    text-decoration: none;
+    box-shadow: 3px 7px gray;
+    border: 1px solid white;
+
+    width: 200px;
+    justify-content: center;
+    font-family: 'Croissant One', cursive;
+}
+
+/* MEDIA Query Sections */
+@media only screen and (min-width: 200px) and (max-width: 950px) {
+    .footer-container {
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+    .first-container {
+        width: 100%;
+        flex-direction: column!important;
+        flex-wrap: wrap!important;
+    }
+
+    .second-container {
+        width: 100%;
+        flex-direction: column!important;
+        flex-wrap: wrap!important;
+        align-content: center;
+    }
+}
+
+/* NEW SEZIONE FOOTER */
+footer {
+    margin: 2%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+
+    background-color: #ffffff61;
+    border: 10px solid #85341d;
+    border-style: double;
+    margin-top: 2.5%;
+    border-radius: 20px;
+}
+
+li.info-title {
+	text-decoration: underline!important;
+    color: blue!important;
+}
+
+li.info-piva {
+	text-decoration: none!important;
+    color: black!important;
+}
+
+.first-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    font-family: 'Playfair Display', serif;
+    color: black;
+    width: 45%;
+}
+
+.second-container{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    color: black;
+    width: 45%;
+}
+
+.first-container li {
+    font-size: 1.5em;
+    line-height: 2.5;
+    font-family: 'Playfair Display', serif;
+}
+
+.second-container p {
+    font-size: 1.5em;
+    font-family: 'Playfair Display', serif;
+}
+
+#info-title {
+    font-size: 1.5em;
+    display: flex;
+    font-weight: bold;
+    justify-content: center;
+    color: #85341d;
+    text-decoration: underline;
+}
+
+#social-title {
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    color: #85341d;
+    text-decoration: underline;
+}
+
+.facebook-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.instagram-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+a.bi.bi-facebook {
+    color: #85341d;
+}
+
+a.bi.bi-instagram {
+    color: #85341d;
+}
+
+.fixed-price-container {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.fixed-product-price {
+    width: 50%;
+    display: flex;
+    font-size: 1em;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.fixed-product-price p {
+    font-family: 'Croissant One', cursive;
+}
+
+.container-img-footer {
+    margin-top: 2.5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-img-footer p {
+    padding-left: 3%;
+}
+
+#logo-img-footer {
+    width: 20%;
+}
+
+@media only screen and (min-width: 1000px) {
+    #logo-img{
+      width: 30%;
+    }
+}
+
+@media only screen and (min-width: 951px) {
+    .second-container {
+        border-left: 10px solid #85341d;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .container-img-footer {
+        flex-direction: column!important;
+    }
+}
+
+@media only screen and (min-width: 600px) and (max-width:950px) {
+    .container-img-footer p {
+        font-size: 1.5em;
+    }
+}
+
+@media only screen and (min-width: 300px) and (max-width: 950px) {
+    .footer-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .first-container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .second-container{
+        width: 90%;
+    }
+}

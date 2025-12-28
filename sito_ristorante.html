@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google Analitycs tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WK0PP38WDX"></script>
+    <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+         gtag('config', 'G-WK0PP38WDX');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+    <meta name="viewport" content="width=device-width, user-scalable=no">
+
+    <link rel="shortcut icon" href="./images/favicon_io/android.png" />
+    <link rel="stylesheet" href="./stylesheet.css">
+    <link rel="text/js" href="./index.js">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Croissant+One&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.0/jquery.min.js"></script>
+    <title>Osteria il Gallo - Menu</title>
+</head>
+
+<body>
+    <div class="fixed">
+        <input type="button" onclick="location.href='#section-head'" class="fcc-btn">
+    </div>
+    <div id="section-head"></div>
+    <!-- Sezione per Anchor Button --> 
+    <div class="head-container">
+        <div class="center-head">
+            <img id="logo-img" src="images/logo_osteria.png">
+        </div>
+    </div>
+
+    <!-- Carusel -->
+    <div class="language-selector">
+        <a href="./index.html"><img src="images/italian-flag.png"></a>
+        <a href="./index_english.html"><img src="images/uk-flag.png"></a>
+    </div>
+    
+    <h3>MEN&Ugrave;</h3>
+    <div class="restaurant-info">
+        <p class="subtitle-information">Osteria Il Gallo - Ristorante Pizzeria</p>
+        <p class="subtitle-information"><strong>Coperto:</strong> 2.00</p> 
+    </div>
+    <!-- Rimpiazzo parte Lista Allergeni -->
+    <div class="container-modal-btn">
+        <button class="show-allergeni" onclick="window.location.href='./allergeni.html';">LISTA ALLERGENI</button>
+    </div>           
+            <!-- Sezione ALLERGENI -->
+            <div id="slider-container" class="slider">
+                <div class="slide">
+                    <img id="img-pizze-classiche" src="images/pizza.png" alt="">
+                    <p>Pizza</p>
+                </div>
+                <div class="slide">
+                    <img id="img-antipasti" src="images/antipasti.png" alt="">
+                    <p>Antipasti</p>
+                </div>
+                <div class="slide">
+                    <img id="img-primi" src="images/pasta.png" alt="">
+                    <p>Primi</p>    
+                </div>
+                <div class="slide">
+                    <img id="img-secondi" src="images/secondi.png" alt="">
+                    <p>Secondi</p>    
+                </div>
+                <div class="slide">
+                    <img id="img-burger" src="images/hamburger.png" alt="">
+                    <p>Burger</p>    
+                </div>
+                <div class="slide">
+                    <img id="img-insalate" src="images/insalata.png" alt="">
+                    <p>Insalate</p>    
+                </div>
+                <div class="slide">
+                    <img id="img-contorni" src="images/patate.png" alt="">
+                    <p>Contorni</p>    
+                </div>
+                <div class="slide">
+                    <img id="img-birre-bottiglia" src="images/birra-bottiglia.png" alt="">
+                    <p>Birre in Bottiglia</p>    
+                </div>
+                <div class="slide">
+                    <img id="img-birre-spina" src="images/birra-spina.png" alt="">
+                    <p>Birre alla Spina</p>    
+                </div>
+                <div class="slide">
+                    <img id="img-bar" src="images/bar.png" alt="">
+                    <p>Bar</p>    
+                </div>
+                <div class="slide">
+                    <img id="img-dolci" src="images/dolce.png" alt="">
+                    <p>Dolci</p>    
+                </div>
+                <div class="slide">
+                    <img id="img-caffe" src="images/caffe.png" alt="">
+                    <p>Caff&egrave; - Amari</p>    
+                </div>
+            </div>
+
+            <div class="container-btn">
+                <div onclick="prev()" class="control-prev-btn">
+                    <img src="images/arrow-left.png">
+                    <p>Precedente</p>
+                </div>
+                <div onclick="next()" class="control-next-btn">
+                    <img src="images/arrow-right.png">
+                    <p>Successivo</p>
+                </div>
+            </div>
+
+            <div class="overlay"></div>
+
+            <div class="products-wrapper">
+                <div class="pizze-classiche-container-block">
+                    <div id="pizze-classiche" class="category-block">
+                        <h1>PIZZE CLASSICHE</h1>
+                    </div>
+                    <div class="product-block">
+                        <div class="product-description">
+                            <div class="product-name-price">
+                                <div class="product-name">
+                                    <h4>MEZZO METRO MARGHERITA</h4>
+                                </div>
+                                <div class="product-price"> 18.00</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-block">
+                        <div class="product-description">
+                            <div class="product-name-price">
+                                <div class="product-name">
+                                    <h4>MEZZO METRO FARCITO</h4>
+                                </div>
+                                <div class="product-price"> 24.00</div>
+                            </div>
+                            <p>
+                                Due farciture a scelta
+                            </p>
+                        </div>
+                    </div>
+                    <div class="product-block">
+                        <div class="product-description">
+                            <div class="product-name-price">
+                                <div class="product-name">
+                                    <h4>1 METRO MARGHERITA</h4>
+                                </div>
+                                <div class="product-price"> 25.00</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-block">
+                        <div class="product-description">
+                            <div class="product-name-price">
+                                <div class="product-name">
+                                    <h4>1 METRO FARCITO</h4>
+                                </div>
+                                <div class="product-price"> 35.00</div>
+                            </div>
+                            <p>
+                                Tre farciture a scelta
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="category-block">
+                    <h1>PIZZE SPECIALI</h1>
+                </div>
+                <div class="product-block">
+                    <div class="product-description">
+                        <div class="product-name-price">
+                            <div class="product-name">
+                                <h4>MEZZO METRO MARINARA</h4>
+                            </div>
+                            <div class="product-price"> 15.00</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-block">
+                    <div class="product-description">
+                        <div class="product-name-price">
+                            <div class="product-name">
+                                <h4>MEZZO METRO FORNARINA CON PROSCIUTTO CRUDO</h4>
+                            </div>
+                            <div class="product-price"> 20.00</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="category-block">
+                    <h1>FARCITURE PIZZA</h1>
+                </div>
+
+                <div class="micro-copy"> 
+                    <p>Seleziona uno o pi&ugrave; farciture per comporre la tua pizza: <br>
+                    </p>
+                    <ul class="legenda">
+                        <li>1/2 metro<span><img class="topping-arrow" src="images/arrow-right.svg"></span> <span class="numFarciture">2 farciture</span></li>
+                        <li>1 metro<span><img class="topping-arrow" src="images/arrow-right.svg"></span> <span class="numFarciture">3 farciture</span></li>
+                    </ul>
+                </div>
+
+                <div id="bigdelbig">
+                    <div id="topdeltop-top"class="parent-container-accordion">
+                      <div class="container-left-right">
+                        <div class="product-container-name">
+                          <h4>MARGHERITA</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                          <p> Pomodoro, mozzarella fior di latte</p>
+                      </div>
+                      <div class="product-container-name">
+                        <h4>CRUDO RUCOLA E GRANA</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                            <p>Pomodoro, mozzarella, prosciutto crudo, rucola, grana</p>
+                      </div>
+                      <div class="product-container-name">
+                            <h4>SPECIALITA'</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                            <p>Pomodoro, scamorza, porcini, radicchio, patate, speck</p>
+                      </div>
+                      <div class="product-container-name">
+                        <h4>SALAME PICCANTE</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                        <p>Pomodoro, mozzarella, ventricina piccante</p>
+                      </div>
+                      <div id="container-transparent-0" class="product-container-name">
+                          <h4>4 STAGIONI</h4>
+                      </div>
+                      <div id="container-transparent-p-0" class="product-description-accordion">
+                          <p>Pomodoro, mozzarella, prosciutto cotto, salsiccia, carciofi, funghi</p>
+                      </div>
+                      <div id="container-transparent-1" class="product-container-name">
+                          <h4>VEGETARIANA</h4>
+                      </div>
+                      <div id="container-transparent-p-1" class="product-description-accordion">
+                          <p>Pomodoro, mozzarella, melanzane, zucchine, radicchio, patate</p>
+                      </div>
+                  </div>
+              </div>
+
+              <!-- <div class="accordion-item"> -->
+                  <a id="top-button"class="accordion-title" href="#">MOSTRA PI&Ugrave; FARCITURE</a>
+                  <img id="image-top-button" src="./images/arrow-down.svg">
+
+                  <div class="accordion-content">
+
+                    <!-- Copiamo il contenuto di Accordion -->
+                    <div id="topdeltop-bottom" class="parent-container-accordion">
+                      <div class="container-left-right">  
+                        <div class="product-container-name">
+                            <h4>NAPOLI</h4>
+                        </div>
+                        <div class="product-description-accordion">
+                            <p> Pomodoro, mozzarella, acciughe, capperi</p>
+                        </div> 
+                        <div class="product-container-name">
+                          <h4>BUFALA E PENDOLINI</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                          <p>Bufala D.O.P, pendolini</p>
+                      </div>
+                      <div class="product-container-name">
+                          <h4>SPECK E RUCOLA</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                          <p>Pomodoro, mozzarella, speck, rucola</p>
+                      </div>
+                      <div class="product-container-name">
+                          <h4>WURSTEL</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                          <p>Pomodoro, mozzarella, wurstel</p>
+                      </div>
+                      <div class="product-container-name">
+                          <h4>PROSCIUTTO CRUDO</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                          <p>Pomodoro, mozzarella, prosciutto crudo</p>
+                      </div>
+                      <div class="product-container-name">
+                          <h4>4 FORMAGGI</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                          <p>Stracchino, mozzarella, scamorza, gorgonzola</p>
+                      </div>
+                      <!-- Fine Transparent -->
+                      <div class="product-container-name">
+                          <h4>PROSCIUTTO COTTO</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                          <p>Pomodoro, mozzarella, prosciutto cotto</p>
+                      </div>
+                      <div class="product-container-name">
+                          <h4>TONNO E CIPOLLA</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                          <p>Pomodoro, mozzarella, tonno, cipolla</p>
+                      </div>
+                      <div class="product-container-name">
+                          <h4>MELANZANE E GRANA</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                          <p>Pomodoro, mozzarella, melanzane, grana</p>
+                      </div>
+                      <div class="product-container-name">
+                          <h4>STRACCHINO E RUCOLA</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                          <p>Pomodoro, mozzarella, stracchino, rucola</p>
+                      </div>
+                      <div class="product-container-name">
+                          <h4>SALSICCIA E PATATE</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                          <p>Pomodoro, mozzarella, salsiccia, patate</p>
+                      </div>
+                      <div class="product-container-name">
+                          <h4>PORCINI E RUCOLA</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                          <p>Pomodoro, mozzarella, porcini, rucola</p>
+                      </div>
+                      <div class="product-container-name">
+                          <h4>SALSICCIA E FUNGHI</h4>
+                      </div>
+                      <div class="product-description-accordion">
+                          <p>Pomodoro, mozzarella, salsiccia, funghi</p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+
+      <a id="bottom-button" class="accordion-title" href="#">MOSTRA MENO FARCITURE</a>
+      <img id="image-bottom-button" src="./images/arrow-up.svg">
+
+      <script>  
+        const accordionTitles = document.querySelectorAll('.accordion-title');
+        var isButtonClicked = "false";
+        var bottom_button = document.getElementById("bottom-button");
+        var image_bottom = document.getElementById("image-bottom-button");
+
+        bottom_button.style.opacity = 0.0;
+        image_bottom.style.opacity = 0.0;
+
+        accordionTitles.forEach(title => {
+          title.addEventListener('click', event => {
+            event.preventDefault();
+            const parent = event.currentTarget.parentNode;
+            const content = parent.querySelector('.accordion-content');
+            const isExpanded = content.getAttribute('aria-expanded') === 'true';
+            content.setAttribute('aria-expanded', !isExpanded);
+
+            if (isButtonClicked == "false") {
+            /* hide buttons */
+              var container_left = document.getElementsByClassName("container-left-right");
+              var top_button = document.getElementById("top-button");
+              var div_topdeltop = document.getElementById("topdeltop-bottom");
+              var bottom_button = document.getElementById("bottom-button");
+              var accordion_content = document.getElementsByClassName("accordion-content");
+              var image_bottom = document.getElementById("image-bottom-button");
+              var image_top = document.getElementById("image-top-button");
+              const heightDiv = div_topdeltop.offsetHeight;
+
+              /* heightDivDifference = 1450 +"px"; */
+              content.style.overflow = "visible";
+              div_topdeltop.style.position = "relative";
+              //modifica del 22/02/2024
+              //div_topdeltop.style.bottom = "270px";
+              top_button.style.opacity = 0.0;
+              bottom_button.style.opacity = 1.0;
+              image_top.style.opacity = 0.0;
+              image_bottom.style.opacity = 1.0;
+
+              top_button.disabled = true;
+              bottom_button.disabled = false;
+              div_topdeltop.classList.toggle("container-left-button-pressed");
+
+              /* div_topdeltop.style.height = heightDivDifference; */
+              accordion_content[0].style.maxHeight = "2100px";
+              //modifica del 22/02/2024
+              accordion_content[0].style.position = "relative";
+              accordion_content[0].style.bottom = "170px";
+              content.style.overflow = "visible";
+              container_left[0].classList.toggle("container-left-button-pressed");
+
+            /* Part Transparent */
+              const container_trasparent_0 = document.getElementById("container-transparent-0");
+              const container_trasparent_1 = document.getElementById("container-transparent-1");
+              const container_trasparent_p_0 = document.getElementById("container-transparent-p-0");
+              const container_trasparent_p_1 = document.getElementById("container-transparent-p-1");
+
+              container_trasparent_0.style.opacity = 1.0;
+              container_trasparent_1.style.opacity = 1.0;
+              container_trasparent_p_0.style.opacity = 1.0;
+              container_trasparent_p_1.style.opacity = 1.0;
+
+      /* Media Query via JS */
+              if (window.innerWidth >= 300 && window.innerWidth <= 350) {
+                var content_2 = document.querySelector(".accordion-content");
+                content_2.style.maxHeight = "1450px";
+                div_topdeltop.style.height = "1450px";
+
+            }
+            if (window.innerWidth >= 350 && window.innerWidth <= 400) {
+                var content_2 = document.querySelector(".accordion-content");
+
+                content_2.style.maxHeight = "1450px";
+                div_topdeltop.style.height = "1450px";
+            }
+        } else if(isButtonClicked == "true") {
+      /* show buttons*/
+          var top_button = document.getElementById("top-button");
+          var bottom_button = document.getElementById("bottom-button");
+          var div_topdeltop = document.getElementById("topdeltop-bottom");
+          var image_bottom = document.getElementById("image-bottom-button");
+          var image_top = document.getElementById("image-top-button");
+          var accordion_content = document.getElementsByClassName("accordion-content");
+          const content = parent.querySelector('.accordion-content');
+          var heightDiv = div_topdeltop.offsetHeight;
+
+          accordion_content[0].style.maxHeight = "0px";
+          content.style.overflow = "hidden";
+          top_button.style.opacity = 1.0;
+          bottom_button.style.opacity = 0.0;
+          image_top.style.opacity = 1.0;
+          image_bottom.style.opacity = 0.0;
+          image_bottom.style.marginBottom = "0px";
+
+          top_button.disabled = false;
+          bottom_button.disabled = true;
+          div_topdeltop.classList.toggle("container-left-button-pressed");
+
+
+      /* Part Transparent */
+          const container_trasparent_0 = document.getElementById("container-transparent-0");
+          const container_trasparent_1 = document.getElementById("container-transparent-1");
+          const container_trasparent_p_0 = document.getElementById("container-transparent-p-0");
+          const container_trasparent_p_1 = document.getElementById("container-transparent-p-1");
+
+          container_trasparent_0.style.opacity = 0.1;
+          container_trasparent_1.style.opacity = 0.1;
+          container_trasparent_p_0.style.opacity = 0.1;
+          container_trasparent_p_1.style.opacity = 0.1;
+      }
+
+      switch(isButtonClicked) {
+      case "true": isButtonClicked = "false";break;
+      case "false": isButtonClicked = "true";break;
+      }
+  });
+});
+
+/* Page full loaded */
+document.addEventListener("DOMContentLoaded", () => {
+    anchor_button = document.getElementsByClassName("fcc-btn");
+    anchor_button[0].style.visibility = "hidden";
+});
+
+/* Scroll Event*/
+document.addEventListener("scroll", (event) => {
+  anchor_button = document.getElementsByClassName("fcc-btn");
+  var lastKnownScrollPosition = window.scrollY;
+
+  if (lastKnownScrollPosition >= 2800) {
+    anchor_button[0].style.visibility = "visible";
+} else if(lastKnownScrollPosition < 2800){
+    anchor_button[0].style.visibility = "collapse";
+}
+});
+
+/* Carusel Part */
+function prev(){
+    document.getElementById('slider-container').scrollLeft -= 270;
+}
+
+function next(){
+    document.getElementById('slider-container').scrollLeft += 270;
+}
+
+function clearIdImg(){
+    document.getElementById("img-pizze-classiche").classList.remove("slide-selected");
+    document.getElementById("img-antipasti").classList.remove("slide-selected");
+    document.getElementById("img-primi").classList.remove("slide-selected");
+    document.getElementById("img-secondi").classList.remove("slide-selected");
+    document.getElementById("img-insalate").classList.remove("slide-selected");
+    document.getElementById("img-burger").classList.remove("slide-selected");
+    document.getElementById("img-contorni").classList.remove("slide-selected");
+    document.getElementById("img-birre-bottiglia").classList.remove("slide-selected");
+    document.getElementById("img-birre-spina").classList.remove("slide-selected");
+    document.getElementById("img-dolci").classList.remove("slide-selected");
+    document.getElementById("img-bar").classList.remove("slide-selected");
+    document.getElementById("img-caffe").classList.remove("slide-selected");
+}
+
+window.onload = function(){
+    document.getElementById("img-pizze-classiche").classList.add("slide-selected");
+}
+
+$("#img-pizze-classiche").on("click", function(){
+    clearIdImg();
+    location.href='#pizze-classiche';
+    document.getElementById("img-pizze-classiche").classList.add("slide-selected");
+});
+
+$("#img-antipasti").on("click", function(){
+    clearIdImg();
+    location.href='#antipasti';
+    document.getElementById("img-antipasti").classList.add("slide-selected");
+});
+
+$("#img-primi").on("click", function(){
+    clearIdImg();
+    location.href='#primi';
+    document.getElementById("img-primi").classList.add("slide-selected");
+});
+
+$("#img-secondi").on("click", function(){
+    clearIdImg();
+    location.href='#secondi';
+    document.getElementById("img-secondi").classList.add("slide-selected");
+
+});
+
+$("#img-insalate").on("click", function(){
+    clearIdImg();
+    location.href='#insalate';
+    document.getElementById("img-insalate").classList.add("slide-selected");
+});
+
+$("#img-burger").on("click", function(){
+    clearIdImg();
+    location.href='#burger';
+    document.getElementById("img-burger").classList.add("slide-selected");
+});
+
+$("#img-contorni").on("click", function(){
+    clearIdImg();
+    location.href='#contorni';
+    document.getElementById("img-contorni").classList.add("slide-selected");
+});
+
+$("#img-birre-bottiglia").on("click", function(){
+    clearIdImg();
+    location.href='#birre-bottiglia';
+    document.getElementById("img-birre-bottiglia").classList.add("slide-selected");
+});
+
+$("#img-birre-spina").on("click", function(){
+    clearIdImg();
+    location.href='#birre-spina';
+    document.getElementById("img-birre-spina").classList.add("slide-selected");
+});
+
+$("#img-dolci").on("click", function(){
+    clearIdImg();
+    location.href='#dolci';
+    document.getElementById("img-dolci").classList.add("slide-selected");
+});
+
+$("#img-bar").on("click", function(){
+    clearIdImg();
+    location.href='#bar';
+    document.getElementById("img-bar").classList.add("slide-selected");
+});
+
+$("#img-caffe").on("click", function(){
+    clearIdImg();
+    location.href='#caffe';
+    document.getElementById("img-caffe").classList.add("slide-selected");
+});
+
+/* Modal */
+const sliderContainer = document.getElementById("slider-container");
+const modal = document.querySelector('.modal');
+const overlay = document.querySelector('.overlay');
+//const btnCloseModal = document.querySelector('.close-modal');
+const btnsOpenModal = document.querySelectorAll('.show-modal');
+
+const openModal = function () {
+    sliderContainer.style.marginTop="-500px";
+    modal.classList.remove('hidden');
+    overlay.classList.remove('hidden');
+};
+
+const closeModal = function () {
+    sliderContainer.style.marginTop="0px";
+    modal.classList.add('hidden');
+    overlay.classList.add('hidden');
+};
+
+for (let i = 0; i < btnsOpenModal.length; i++)
+    btnsOpenModal[i].addEventListener('click', openModal);
+
+//overlay.addEventListener('click', closeModal);
+
+document.addEventListener('keydown', function (event) {
+    console.log(event.key);
+
+    if (event.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeModal();
+    }
+});
+
+
+</script>
+
+<!-- Fine Sezione Accordion -->
+<div id="antipasti" class="category-block">
+<h1>ANTIPASTI</h1>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>AFFETTATI</h4>
+        </div>
+        <div class="product-price"> 15.00</div>
+    </div>
+    <p>
+        Crudo di mora romagnola stagionatura 18-23 Presidio Slow Food, salame stagionato, rustichello romagnolo Presidio Slow Food, prosciutto cotto filiera italiana controllata, prosciutto razza suina autoctona della Romagna
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>CROSTINI</h4>
+        </div>
+        <div class="product-price"> 12.00</div>
+    </div>
+    <p>
+        Pane tipo pugliese, verdure, mozzarella, salsiccia, rustichello romagnolo
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>ANTIPASTO DELLA CASA</h4>
+        </div>
+        <div class="product-price"> 23.00</div>
+    </div>
+    <p>
+        Affettati, crostini, formaggio Centrale del Latte di Bressanone
+    </p>
+</div>
+</div>
+<div id="primi" class="category-block">
+<h1>PRIMI</h1>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>STROZZAPRETI FUNGHI E SALSICCIA</h4>
+        </div>
+        <div class="product-price"> 9.00</div>
+    </div>
+    <p>
+        Salsiccia, funghi champignon e porcini, pendolini, prezzemolo, panna
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>RAVIOLACCI ALLE PRIMIZIE DI STAGIONE</h4>
+        </div>
+        <div class="product-price"> 9.00</div>
+    </div>
+    <p>
+        Verdure di stagione del nostro orto
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>GNOCCHI ALLE VERDURE</h4>
+        </div>
+        <div class="product-price"> 9.00</div>
+    </div>
+    <p>
+        Verdure di stagione del nostro orto
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>TAGLIATELLE AL RAGÙ</h4>
+        </div>
+        <div class="product-price"> 9.00</div>
+    </div>
+    <p>
+        Carne macinata, pomodoro, sedano, carote, cipolla, olio exstra vergine, sale, pepe
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>TORTELLINI PASTICCIATI</h4>
+        </div>
+        <div class="product-price"> 10.00</div>
+    </div>
+    <p>
+        Ragù e panna
+    </p>
+</div>
+</div>
+<div id="secondi" class="category-block">
+<h1>SECONDI</h1>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>FILETTO ALLA GRIGLIA</h4>
+        </div>
+        <div class="product-price"> 25.00</div>
+    </div>
+    <p>
+        Bovino di razza chianina filiera italiana controllata
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>FILETTO AI PORCINI</h4>
+        </div>
+        <div class="product-price"> 25.00</div>
+    </div>
+    <p>
+        Bovino di razza chianina filiera italiana controllata
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>TAGLIATA RUCOLA E GRANA</h4>
+        </div>
+        <div class="product-price"> 25.00</div>
+    </div>
+    <p>
+        Bovino di razza chianina filiera italiana controllata
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>TAGLIATA SALE GROSSO DI CERVIA E ROSMARINO</h4>
+        </div>
+        <div class="product-price"> 25.00</div>
+    </div>
+    <p>
+        Bovino di razza chianina filiera italiana controllata
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>COTOLETTA CON PATATINE FRITTE</h4>
+        </div>
+        <div class="product-price"> 12.00</div>
+    </div>
+    <p>
+        Cotoletta di tacchino allevato a terra filiera italiana controllata
+    </p>
+</div>
+</div>
+<div id="burger" class="category-block">
+<h1>BURGER</h1>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>BIG BURGER</h4>
+        </div>
+        <div class="product-price"> 13.00</div>
+    </div>
+    <p>
+        Hamburger di bovino azienda Gourmet Burger, pomodoro, insalata, formaggio Leerdammer
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>VEGETARIANO</h4>
+        </div>
+        <div class="product-price"> 11.00</div>
+    </div>
+    <p>
+        Zucchine, melanzane, radicchio, scamorza affumicata
+    </p>
+</div>
+</div>
+<div id="insalate" class="category-block">
+<h1>INSALATE</h1>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>MISTA</h4>
+        </div>
+        <div class="product-price"> 4.00</div>
+    </div>
+    <p>
+        Insalata verde, pomodori, carote
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>CAPRESE</h4>
+        </div>
+        <div class="product-price"> 11.00</div>
+    </div>
+    <p>
+        Pomodori a fette, mozzarella di bufala D.O.P, origano, basilico
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>INSALATONA</h4>
+        </div>
+        <div class="product-price"> 11.00</div>
+    </div>
+    <p>
+        Tonno, insalata verde, rucola, pendolini, olive, mozzarella, mais, uovo sodo
+    </p>
+</div>
+</div>
+<div id="contorni" class="category-block">
+<h1>CONTORNI</h1>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>PATATE FRITTE</h4>
+        </div>
+        <div class="product-price"> 4.00</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>VERDURE ALLA GRIGLIA</h4>
+        </div>
+        <div class="product-price"> 6.00</div>
+    </div>
+    <p>
+        Melanzane, zucchine, radicchio, funghi, pomodoro
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>PATATE AL FORNO</h4>
+        </div>
+        <div class="product-price"> 5.00</div>
+    </div>
+</div>
+</div>
+<div id="dolci" class="category-block">
+<h1>DOLCI</h1>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>PANNA COTTA</h4>
+        </div>
+
+        <div class="product-price"> 5.00</div>
+    </div>
+    <p class="home-made-text">&#42; Fatto in casa</p>
+    <p>
+        Panna Centrale del latte di Bressanone, zucchero, colla di pesce
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>SEMIFREDDO DELLA CASA</h4>
+        </div>
+        <div class="product-price"> 6.00</div>
+    </div>
+    <p>
+        Uova, zucchero, panna Centrale del latte di Bressanone
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>MASCARPONE</h4>
+        </div>
+        <div class="product-price"> 6.00</div>
+    </div>
+    <p class="home-made-text">&#42; Fatto in casa</p>
+    <p>
+        Mascarpone Centrale del latte di Bressanone, uova, zucchero, panna
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>TIRAMISÙ</h4>
+        </div>
+        <div class="product-price"> 6.50</div>
+    </div>
+    <p class="home-made-text">&#42; Fatto in casa</p>
+    <p>
+        Mascarpone Centrale del latte di Bressanone, savoiardi, caffè, panna, zucchero, uova
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>TORTINO AL CIOCCOLATO</h4>
+        </div>
+        <div class="product-price"> 6.50</div>
+    </div>
+    <p class="home-made-text">&#42; Fatto in casa</p>
+    <p>
+        Uova, zucchero, farina, cioccolato fondente Lindt, burro
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>SORBETTO AL LIMONE O CAFFÈ</h4>
+        </div>
+        <div class="product-price"> 3.50</div>
+    </div>
+    <p>
+        Gelato al limone o caffè
+    </p>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>TARTUFO BIANCO, NERO, PISTACCHIO</h4>
+        </div>
+        <div class="product-price"> 6.00</div>
+    </div>
+    <p>
+        Pasticceria artigianale
+    </p>
+</div>
+</div>
+<div id="birre-bottiglia" class="category-block">
+<h1>BIRRE IN BOTTIGLIA</h1>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>WEISS BIER BOTTIGLIA 50 CL.</h4>
+        </div>
+        <div class="product-price"> 6.00</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>BIRRA ARTIGIANALE ROSSA</h4>
+        </div>
+        <div class="product-price"> 7.00</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>BIRRA ARTIGIANALE IPA</h4>
+        </div>
+        <div class="product-price"> 7.00</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>BIRRA ARTIGIANALE BIONDA</h4>
+        </div>
+        <div class="product-price"> 7.00</div>
+    </div>
+</div>
+</div>
+<div id="birre-spina" class="category-block">
+<h1>BIRRE ALLA SPINA</h1>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>PILLS</h4>
+        </div>
+<!--             <div class="product-price"> 4.50 /  6.00 /  12.00</div>
+-->        </div>
+     <div class="fixed-price-container">
+        <div>
+            <p>Piccola</p>
+            <p>Media</p>
+            <p>1 LT.</p>
+        </div>
+        <div class="fixed-product-price">
+            <p> 4.50</p>
+            <p> 6.00</p>
+            <p> 12.00</p>
+        </div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>HELLES OPPURE BIRRA ICHNUSA NON FILTRATA</h4>
+        </div>
+<!--             <div class="product-price"> 5.00 /  6.50 /  13.00</div>-->
+    </div>
+    <div class="fixed-price-container">
+        <div>
+            <p>Piccola</p>
+            <p>Media</p>
+            <p>1 LT.</p>
+        </div>
+        <div class="fixed-product-price">
+            <p> 5.00</p>
+            <p> 6.50</p>
+            <p> 13.00</p>
+        </div>
+    </div>
+</div>
+</div>
+<div id="bar" class="category-block">
+<h1>BAR</h1>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>ACQUA MINERALE BOTTIGLIA 75 CL.</h4>
+        </div>
+        <div class="product-price"> 2.50</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>VINO DELLA CASA BIANCO FRIZZANTE</h4>
+        </div>
+<!--             <div class="product-price"> 11.00 /  5.50 /  3.50</div>-->
+    </div>
+    <div class="fixed-price-container">
+        <div>
+            <p>1 LT.</p>
+            <p>MEZZO LT.</p>
+            <p>1 Quarto di LT.</p>
+        </div>
+        <div class="fixed-product-price">
+            <p> 11.00</p>
+            <p> 5.50</p>
+            <p> 3.50</p>
+        </div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>VINO ROSSO BOTTIGLIA</h4>
+        </div>
+<!--             <div class="product-price"> 12.00 /  6.00 /  4.00</div>-->
+
+    </div>
+    <div class="fixed-price-container">
+        <div>
+            <p>75 CL.</p>
+            <p>Mezzo LT.</p>
+            <p>1 Quarto di LT.</p>
+        </div>
+        <div class="fixed-product-price">
+            <p> 12.00</p>
+            <p> 6.00</p>
+            <p> 4.00</p>
+        </div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>COCA COLA ALLA SPINA</h4>
+        </div>
+<!--             <div class="product-price"> 4.00 /  4.50</div>-->
+    </div>
+    <div class="fixed-price-container">
+        <div>
+            <p>Piccola</p>
+            <p>Media</p>
+        </div>
+        <div class="fixed-product-price">
+            <p> 4.00</p>
+            <p> 4.50</p>
+        </div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>COCA COLA BOTTIGLIA DI VETRO</h4>
+        </div>
+<!--             <div class="product-price"> 4.50 /  8.50</div>-->
+    </div>
+    <div class="fixed-price-container">
+        <div>
+            <p>33 CL.</p>
+            <p>1 LT.</p>
+        </div>
+        <div class="fixed-product-price">
+            <p> 4.50</p>
+            <p> 8.50</p>
+        </div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>COCA COLA ZERO BOTTIGLIA DI VETRO</h4>
+        </div>
+<!--             <div class="product-price"> 4.50</div>
+-->        </div>
+    <div class="fixed-price-container">
+        <div>
+            <p>33 CL.</p>
+        </div>
+        <div class="fixed-product-price">
+            <p> 4.50</p>
+        </div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>GAZZOSA/ARANCIATA/CHINOTTO BOTTIGLIA DI VETRO</h4>
+        </div>
+    </div>
+    <div class="fixed-price-container">
+        <div>
+            <p>33 CL.</p>
+        </div>
+        <div class="fixed-product-price">
+            <p> 5.00</p>
+        </div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>THÈ FREDDO LIMONE E PESCA</h4>
+        </div>
+<!--             <div class="product-price"> 5.00</div> -->        
+    </div>
+    <div class="fixed-price-container">
+        <div>
+            <p>33 CL.</p>
+        </div>
+        <div class="fixed-product-price">
+            <p> 5.00</p>
+        </div>
+    </div>
+</div>
+</div>
+<div id="caffe" class="category-block">
+<h1>CAFFÈ - AMARI</h1>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>CAFFÈ</h4>
+        </div>
+        <div class="product-price"> 2.00</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>CAFFÈ CORRETTO</h4>
+        </div>
+        <div class="product-price"> 3.00</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>CAFFÈ DECAFFEINATO</h4>
+        </div>
+        <div class="product-price"> 2.50</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>CAFFÈ D'ORZO</h4>
+        </div>
+        <div class="product-price"> 2.50</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>AMARI</h4>
+        </div>
+        <div class="product-price"> 4.00</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>GRAPPE</h4>
+        </div>
+        <div class="product-price"> 5.00</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>RUM / WHISKY</h4>
+        </div>
+        <div class="product-price"> 7.00</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>LIMONCELLO / LIQUIRIZIA</h4>
+        </div>
+        <div class="product-price"> 2.50</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>LIMONCELLO BOTTIGLIETTA</h4>
+        </div>
+        <div class="product-price"> 8.00</div>
+    </div>
+</div>
+</div>
+<div class="product-block">
+<div class="product-description">
+    <div class="product-name-price">
+        <div class="product-name">
+            <h4>LIQUIRIZIA BOTTIGLIETTA</h4>
+        </div>
+        <div class="product-price"> 9.00</div>
+    </div>
+</div>
+</div>
+</div>
+
+<!-- Sezione FOOTER -->
+<footer>
+    <div class="footer-container">
+    <div class="first-container">
+        <div class="container-img-footer">
+            <img id="logo-img-footer" src="images/logo_osteria.png">
+            <p>OsteriailGallo - Ristorante Pizzeria</p>
+        </div>
+        <p id="info-title">INFO</p>
+        <div class="footer-content">
+            <ul>
+                <li>Via Tristano e Isotta, 18</li>
+                <li>47922 Rimini (RN)</li>
+                <li class="info-telefono">Tel: +39 0541 775813</li>
+                <li class="info-piva">P.I. 03887700403</li>
+            </ul>
+        </div>
+    </div>
+    <div class="second-container">
+        <div class="social-content">
+            <p id="social-title">SOCIAL</p>
+            <div class="facebook-footer">
+                <a class="bi bi-facebook" href="https://www.facebook.com/OsteriailGallo" style="font-size: 3rem;"></a>
+                <p>Osteria il gallo - Pizza al Metro</p>
+            </div>
+            <div class="instagram-footer">
+                <a class="bi bi-instagram" href="https://instagram.com/ilgallorimini?igshid=NzZlODBkYWE4Ng==" style="font-size: 3rem;"></a>
+                <p>ilgallorimini</p>
+            </div>
+        </div>
+    </div>
+    </div>
+    </footer>
+</body>
+</html>
